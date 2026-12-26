@@ -1,15 +1,25 @@
 # Python Studies 🐍
 
-Repository dedicated to my journey of learning Python, organizing exercises, practicing programming logic, and developing problem-solving skills.
+Repository dedicated to my journey of learning Python, practicing programming logic, and improving my problem-solving skills.
 
-Here I keep my solutions, experiments, revisions, and projects created throughout my studies.
+This repository contains exercises, study notes, revisions, and personal projects developed throughout my learning process.
 
-## 📚 Repository Structure
-
-The repository is organized by learning source and course progression.
+## 📂 Repository Structure
 
 ```text
 python-studies/
+│
+├── exercicios/
+│   ├── 1.py
+│   ├── 2.py
+│   ├── ...
+│   ├── 95.py
+│   ├── atividade1.py
+│   ├── dicionarios.py
+│   ├── listas_1.py
+│   ├── listas_2.py
+│   ├── testes.py
+│   └── tuplas.py
 │
 ├── livros/
 │   └── introducao-a-programacao-com-python/
@@ -33,38 +43,57 @@ python-studies/
 │   ├── recomecando-mundo-3/
 │   └── refazendo-mundo-2/
 │
-└── projetos/
+├── projetos/
+│
+└── README.md
 ```
 
-## 🎓 Courses and Learning Resources
+## 📚 Courses and Learning Resources
 
-### Curso em Vídeo
-Exercises and practical activities from the Python course, organized into three learning stages:
+### Curso em Vídeo — Python 3
 
-- **Mundo 1:** Programming fundamentals and basic Python syntax.
-- **Mundo 2:** Conditional structures, repetition, and more complex logic.
-- **Mundo 3:** Data structures, functions, and advanced exercises.
+Exercises and practical activities from the Curso em Vídeo Python course, organized by learning stages:
 
-### Books
-Exercises and examples developed while studying programming books.
+- **Mundo 1:** Exercises 001–035.
+- **Mundo 2:** Exercises 036–071.
+- **Mundo 3:** Exercises 072–087 and subsequent course exercises.
 
-### Reviews and Practice
-Exercises revisited and rewritten to reinforce concepts, improve solutions, and consolidate knowledge.
+### 🔄 Exercises — Ongoing Practice
 
-## 🛠️ Technologies
+A dedicated collection of exercises being solved again, following the Curso em Vídeo Python course.
+
+Unlike the original course folders, these exercises are organized sequentially, without separating them by learning stages.
+
+This section also contains study notes and practical examples covering topics such as:
+
+- Python Lists
+- Tuples
+- Dictionaries
+
+### 📖 Books
+
+Exercises and example programs developed while studying programming books.
+
+### 🔁 Reviews and Practice
+
+Exercises revisited and rewritten to reinforce programming concepts, improve solutions, and consolidate knowledge.
+
+## 🛠️ Technologies and Tools
 
 - Python 3
 - Git and GitHub
 - Linux
+- Visual Studio Code
 
-## 🎯 Goals
+## 🎯 Learning Goals
 
 - Strengthen programming logic and problem-solving skills.
 - Improve Python programming practices.
-- Practice data structures and algorithms.
+- Study data structures and algorithms.
+- Practice writing clean and readable code.
 - Develop personal projects.
-- Maintain a record of my learning progress.
+- Track my progress as a software development student.
 
 ---
 
-*This repository is continuously updated as I learn and improve my programming skills.*
+*This repository is continuously updated as I learn, practice, and improve my programming skills.*
