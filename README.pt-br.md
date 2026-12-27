@@ -6,50 +6,6 @@ Repositório dedicado à minha jornada de aprendizado em Python, à prática de 
 
 Este repositório reúne exercícios, anotações de estudo, revisões e projetos pessoais desenvolvidos ao longo do meu processo de aprendizado.
 
-## 📂 Estrutura do Repositório
-
-```text
-python-studies/
-│
-├── exercicios/
-│   ├── 1.py
-│   ├── 2.py
-│   ├── ...
-│   ├── 95.py
-│   ├── atividade1.py
-│   ├── dicionarios.py
-│   ├── listas_1.py
-│   ├── listas_2.py
-│   ├── testes.py
-│   └── tuplas.py
-│
-├── livros/
-│   └── introducao-a-programacao-com-python/
-│       ├── Exercícios/
-│       └── Programas/
-│
-├── mundo-1/
-│   ├── curso-em-video/
-│   ├── exercicios-das-aulas/
-│   └── scripts-python/
-│
-├── mundo-2/
-│   ├── curso-em-video/
-│   └── exercicios-das-aulas/
-│
-├── mundo-3/
-│   ├── curso-em-video/
-│   └── exercicios-das-aulas/
-│
-├── revisoes-e-pratica/
-│   ├── recomecando-mundo-3/
-│   └── refazendo-mundo-2/
-│
-├── projetos/
-│
-└── README.md
-```
-
 ## 📚 Cursos e Recursos de Aprendizado
 
 ### Curso em Vídeo — Python 3
