@@ -1,3 +1,5 @@
+[🇧🇷 Português](README.pt-br.md) | [🇺🇸 English](README.md)
+
 # Python Studies 🐍
 
 Repository dedicated to my journey of learning Python, practicing programming logic, and improving my problem-solving skills.
