@@ -1,14 +1,27 @@
-atividades_restantes = dict()
-atividades_restantes['mundo_3'] = {'Aulas': 4, 'Exercícios': 19}
-atividades_restantes['livro'] = {'Exercícios': 66}
-atividades_restantes['youtube'] = {'Aulas': 27, 'Lives': 7}
+import os
+import json
 
-atividades_concluidas = dict()
-atividades_concluidas['mundo_3'] = {'Aulas': 0, 'Exercícios': 0}
-atividades_concluidas['livro'] = {'Exercícios': 0}
-atividades_concluidas['youtube'] = {'Aulas': 0, 'Lives': 0}
+if os.path.exists('atividades_restantes.json'):
+    
+    with open('atividades_restantes.json', 'r') as arquivo:
+        atividades_restantes = json.load(arquivo)
+            
+else:
+    atividades_restantes = dict()
+    atividades_restantes['mundo_3'] = {'Aulas': 4, 'Exercícios': 19}
+    atividades_restantes['livro'] = {'Exercícios': 66}
+    atividades_restantes['youtube'] = {'Aulas': 27, 'Lives': 7}
 
-percentual_livro = percentual_mundo_3_aulas = percentual_mundo_3_exercicios = percentual_youtube_aulas = percentual_youtube_lives = 0
+if os.path.exists('atividades_concluidas.json'):
+
+    with open('atividades_concluidas.json', 'r') as arquivo:
+        atividades_concluidas = json.load(arquivo)
+
+else:
+    atividades_concluidas = dict()
+    atividades_concluidas['mundo_3'] = {'Aulas': 0, 'Exercícios': 0}
+    atividades_concluidas['livro'] = {'Exercícios': 0}
+    atividades_concluidas['youtube'] = {'Aulas': 0, 'Lives': 0}
 
 while True:
     assunto = str()
@@ -26,7 +39,10 @@ while True:
                 if mundo_3_aulas <= atividades_restantes['mundo_3']['Aulas']:
                     atividades_concluidas['mundo_3']['Aulas'] += mundo_3_aulas
                     atividades_restantes['mundo_3']['Aulas'] -= mundo_3_aulas
-            percentual_mundo_3_aulas = atividades_concluidas['mundo_3']['Aulas'] / (atividades_concluidas['mundo_3']['Aulas'] + atividades_restantes['mundo_3']['Aulas']) * 100
+                    with open('atividades_concluidas.json', 'w') as arquivo:
+                        json.dump(atividades_concluidas, arquivo, indent=4)
+                    with open('atividades_restantes.json', 'w') as arquivo:
+                        json.dump(atividades_restantes, arquivo, indent=4)
             
             if atividades_restantes['mundo_3']['Exercícios'] == 0:
                 print('Todos os exercícios já foram concluídos! ')
@@ -38,8 +54,11 @@ while True:
                 if mundo_3_exercicios <= atividades_restantes['mundo_3']['Exercícios']:
                     atividades_concluidas['mundo_3']['Exercícios'] += mundo_3_exercicios
                     atividades_restantes['mundo_3']['Exercícios'] -= mundo_3_exercicios
-            percentual_mundo_3_exercicios = atividades_concluidas['mundo_3']['Exercícios'] / (atividades_concluidas['mundo_3']['Exercícios'] + atividades_restantes['mundo_3']['Exercícios']) * 100
-
+                    with open('atividades_concluidas.json', 'w') as arquivo:
+                        json.dump(atividades_concluidas, arquivo, indent=4)
+                    with open('atividades_restantes.json', 'w') as arquivo:
+                        json.dump(atividades_restantes, arquivo, indent=4)
+            
         elif assunto == 'L':  
             if atividades_restantes['livro']['Exercícios'] == 0:
                 print('Todos os exercícios já foram concluídos! ')
@@ -51,7 +70,10 @@ while True:
                 if livro_exercicios <= atividades_restantes['livro']['Exercícios']:
                     atividades_concluidas['livro']['Exercícios'] += livro_exercicios
                     atividades_restantes['livro']['Exercícios'] -= livro_exercicios
-            percentual_livro = atividades_concluidas['livro']['Exercícios'] / (atividades_concluidas['livro']['Exercícios'] + atividades_restantes['livro']['Exercícios']) * 100
+                    with open('atividades_concluidas.json', 'w') as arquivo:
+                        json.dump(atividades_concluidas, arquivo, indent=4)
+                    with open('atividades_restantes.json', 'w') as arquivo:
+                        json.dump(atividades_restantes, arquivo, indent=4)
 
         elif assunto == 'Y':    
             if atividades_restantes['youtube'] ['Aulas'] == 0:
@@ -64,7 +86,10 @@ while True:
                 if youtube_aulas <= atividades_restantes['youtube']['Aulas']:
                     atividades_concluidas['youtube']['Aulas'] += youtube_aulas
                     atividades_restantes['youtube']['Aulas'] -= youtube_aulas
-            percentual_youtube_aulas = atividades_concluidas['youtube']['Aulas'] / (atividades_concluidas['youtube']['Aulas'] + atividades_restantes['youtube']['Aulas']) * 100
+                    with open('atividades_concluidas.json', 'w') as arquivo:
+                        json.dump(atividades_concluidas, arquivo, indent=4)
+                    with open('atividades_restantes.json', 'w') as arquivo:
+                        json.dump(atividades_restantes, arquivo, indent=4)
                 
             if atividades_restantes['youtube']['Lives'] == 0:
                 print('Todas as lives já foram concluídas! ')
@@ -76,13 +101,23 @@ while True:
                 if youtube_lives <= atividades_restantes['youtube']['Lives']:
                     atividades_concluidas['youtube']['Lives'] += youtube_lives
                     atividades_restantes['youtube']['Lives'] -= youtube_lives
-            percentual_youtube_lives = atividades_concluidas['youtube']['Lives'] / (atividades_concluidas['youtube']['Lives'] + atividades_restantes['youtube']['Lives']) * 100
-
+                    with open('atividades_concluidas.json', 'w') as arquivo:
+                        json.dump(atividades_concluidas, arquivo, indent=4)
+                    with open('atividades_restantes.json', 'w') as arquivo:
+                        json.dump(atividades_restantes, arquivo, indent=4)
+            
     continuar = str()
     while continuar not in ('S', 'N'):
         continuar = str(input('Quer continuar? [S/N]: ')).upper().strip()
     if continuar == 'N':
         break
+
+#Porcentagens
+percentual_mundo_3_exercicios = atividades_concluidas['mundo_3']['Exercícios'] / (atividades_concluidas['mundo_3']['Exercícios'] + atividades_restantes['mundo_3']['Exercícios']) * 100
+percentual_mundo_3_aulas = atividades_concluidas['mundo_3']['Aulas'] / (atividades_concluidas['mundo_3']['Aulas'] + atividades_restantes['mundo_3']['Aulas']) * 100
+percentual_livro = atividades_concluidas['livro']['Exercícios'] / (atividades_concluidas['livro']['Exercícios'] + atividades_restantes['livro']['Exercícios']) * 100
+percentual_youtube_aulas = atividades_concluidas['youtube']['Aulas'] / (atividades_concluidas['youtube']['Aulas'] + atividades_restantes['youtube']['Aulas']) * 100
+percentual_youtube_lives = atividades_concluidas['youtube']['Lives'] / (atividades_concluidas['youtube']['Lives'] + atividades_restantes['youtube']['Lives']) * 100
 
 print('~'*40)
 print('Percentuais de conclusão: ')
