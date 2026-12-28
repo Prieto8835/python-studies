@@ -45,9 +45,9 @@ Currently, development is focused on tracking Python study activities.
 
 The project is currently under development, and new features will be implemented gradually.
 
-- [ ] Implement data persistence using files.
-- [ ] Integrate JSON storage.
-- [ ] Automatically load previously saved progress.
+- [x] Implement data persistence using files.
+- [x] Integrate JSON storage.
+- [x] Automatically load previously saved progress.
 - [ ] Expand tracking to other subjects.
 - [ ] Improve code organization and structure.
 - [ ] Develop an interface for progress visualization.
