@@ -9,5 +9,42 @@
     "youtube": {
         "Aulas": 0,
         "Lives": 0
+    },
+    "c_m02": {
+        "Aulas": 0,
+        "Exerc\u00edcios": 0
+    },
+    "c_m03": {
+        "Aulas": 0,
+        "Exerc\u00edcios": 0
+    },
+    "c_yt": {
+        "Aulas": 0
+    },
+    "linux_m03": {
+        "Aulas": 0
+    },
+    "linux_m04": {
+        "Aulas": 0
+    },
+    "linux_m05": {
+        "Aulas": 0
+    },
+    "git_estudonauta": {
+        "Aulas": 0
+    },
+    "git_yt": {
+        "Aulas": 0
+    },
+    "ia_vibecoding": {
+        "Aulas": 0,
+        "Lives": 0,
+        "Aula na \u00cdntegra": 0
+    },
+    "ia_engenharia_contexto": {
+        "Aulas": 0
+    },
+    "ia_tarefas_compleas": {
+        "Aulas": 0
     }
 }
