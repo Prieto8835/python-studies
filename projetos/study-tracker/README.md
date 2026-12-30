@@ -48,8 +48,8 @@ The project is currently under development, and new features will be implemented
 - [x] Implement data persistence using files.
 - [x] Integrate JSON storage.
 - [x] Automatically load previously saved progress.
-- [ ] Expand tracking to other subjects.
-- [ ] Improve code organization and structure.
+- [x] Expand tracking to other subjects.
+- [x] Improve code organization and structure.
 - [ ] Develop an interface for progress visualization.
 
 ## 💻 How to Run

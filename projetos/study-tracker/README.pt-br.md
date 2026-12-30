@@ -48,8 +48,8 @@ O projeto está em desenvolvimento e novas funcionalidades serão implementadas 
 - [x] Implementar persistência de dados com arquivos.
 - [x] Integrar armazenamento utilizando JSON.
 - [x] Recuperar automaticamente o progresso anterior.
-- [ ] Expandir o controle para outras disciplinas.
-- [ ] Melhorar a organização e a estrutura do código.
+- [x] Expandir o controle para outras disciplinas.
+- [x] Melhorar a organização e a estrutura do código.
 - [ ] Desenvolver uma interface para visualização do progresso.
 
 ## 💻 Execução
